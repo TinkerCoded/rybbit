@@ -34,7 +34,7 @@ const pluginList = [
             maxRequests: STANDARD_API_RATE_LIMIT,
           },
         }
-      : {}),
+      : { rateLimit: { enabled: false } }),
   }),
   dash(),
   organization({
